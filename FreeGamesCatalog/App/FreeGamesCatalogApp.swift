@@ -9,12 +9,14 @@ import SwiftUI
 
 @main
 struct FreeGamesCatalogApp: App {
-    let persistenceController = PersistenceController.shared
+    // Shared Core Data stack
+    let persistence = PersistenceController.shared
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
-                .environment(\.managedObjectContext, persistenceController.container.viewContext)
+            StartupView()
+                .environmentObject(persistence)
+                .environment(\.managedObjectContext, persistence.container.viewContext)
         }
     }
 }

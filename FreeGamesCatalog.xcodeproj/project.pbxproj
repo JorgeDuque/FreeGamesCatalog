@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		D83D76AD2EB67ACF00C39F4F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D83D76AC2EB67ACE00C39F4F /* Theme.swift */; };
+		D83D76AF2EB67B3600C39F4F /* GameRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D83D76AE2EB67B3600C39F4F /* GameRowView.swift */; };
 		D860B9F72EB50F8000862D88 /* FreeGamesCatalogApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860B9F62EB50F8000862D88 /* FreeGamesCatalogApp.swift */; };
 		D860B9F92EB50F8000862D88 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860B9F82EB50F8000862D88 /* ContentView.swift */; };
 		D860B9FB2EB50F8300862D88 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D860B9FA2EB50F8300862D88 /* Assets.xcassets */; };
@@ -16,6 +18,16 @@
 		D860BA0D2EB50F8300862D88 /* FreeGamesCatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860BA0C2EB50F8300862D88 /* FreeGamesCatalogTests.swift */; };
 		D860BA172EB50F8300862D88 /* FreeGamesCatalogUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860BA162EB50F8300862D88 /* FreeGamesCatalogUITests.swift */; };
 		D860BA192EB50F8300862D88 /* FreeGamesCatalogUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860BA182EB50F8300862D88 /* FreeGamesCatalogUITestsLaunchTests.swift */; };
+		D860BA2B2EB530B900862D88 /* GameDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860BA2A2EB530B900862D88 /* GameDTO.swift */; };
+		D860BA2D2EB5311500862D88 /* GameService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860BA2C2EB5311500862D88 /* GameService.swift */; };
+		D860BA302EB5324900862D88 /* GameRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860BA2F2EB5324900862D88 /* GameRepository.swift */; };
+		D860BA352EB533AB00862D88 /* StartupViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860BA342EB533AB00862D88 /* StartupViewModel.swift */; };
+		D860BA372EB533C800862D88 /* StartupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860BA362EB533C800862D88 /* StartupView.swift */; };
+		D860BA392EB5366100862D88 /* GameListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860BA382EB5366100862D88 /* GameListViewModel.swift */; };
+		D860BA3B2EB5368300862D88 /* GameListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860BA3A2EB5368300862D88 /* GameListView.swift */; };
+		D860BA3D2EB5372000862D88 /* GameDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860BA3C2EB5372000862D88 /* GameDetailView.swift */; };
+		D860BA3F2EB5373A00862D88 /* EditGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D860BA3E2EB5373A00862D88 /* EditGameView.swift */; };
+		D860BA422EB53E2D00862D88 /* sample.json in Resources */ = {isa = PBXBuildFile; fileRef = D860BA412EB53E2C00862D88 /* sample.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -36,6 +48,8 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		D83D76AC2EB67ACE00C39F4F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		D83D76AE2EB67B3600C39F4F /* GameRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRowView.swift; sourceTree = "<group>"; };
 		D860B9F32EB50F8000862D88 /* FreeGamesCatalog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FreeGamesCatalog.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D860B9F62EB50F8000862D88 /* FreeGamesCatalogApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeGamesCatalogApp.swift; sourceTree = "<group>"; };
 		D860B9F82EB50F8000862D88 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -48,6 +62,16 @@
 		D860BA122EB50F8300862D88 /* FreeGamesCatalogUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FreeGamesCatalogUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D860BA162EB50F8300862D88 /* FreeGamesCatalogUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeGamesCatalogUITests.swift; sourceTree = "<group>"; };
 		D860BA182EB50F8300862D88 /* FreeGamesCatalogUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeGamesCatalogUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		D860BA2A2EB530B900862D88 /* GameDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameDTO.swift; sourceTree = "<group>"; };
+		D860BA2C2EB5311500862D88 /* GameService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameService.swift; sourceTree = "<group>"; };
+		D860BA2F2EB5324900862D88 /* GameRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRepository.swift; sourceTree = "<group>"; };
+		D860BA342EB533AB00862D88 /* StartupViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartupViewModel.swift; sourceTree = "<group>"; };
+		D860BA362EB533C800862D88 /* StartupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartupView.swift; sourceTree = "<group>"; };
+		D860BA382EB5366100862D88 /* GameListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameListViewModel.swift; sourceTree = "<group>"; };
+		D860BA3A2EB5368300862D88 /* GameListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameListView.swift; sourceTree = "<group>"; };
+		D860BA3C2EB5372000862D88 /* GameDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameDetailView.swift; sourceTree = "<group>"; };
+		D860BA3E2EB5373A00862D88 /* EditGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditGameView.swift; sourceTree = "<group>"; };
+		D860BA412EB53E2C00862D88 /* sample.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sample.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,11 +122,12 @@
 		D860B9F52EB50F8000862D88 /* FreeGamesCatalog */ = {
 			isa = PBXGroup;
 			children = (
-				D860B9F62EB50F8000862D88 /* FreeGamesCatalogApp.swift */,
+				D860BA252EB52FF300862D88 /* App */,
+				D860BA282EB5303100862D88 /* Core */,
+				D860BA272EB5302900862D88 /* Features */,
+				D860BA262EB5301100862D88 /* Resources */,
 				D860B9F82EB50F8000862D88 /* ContentView.swift */,
 				D860B9FA2EB50F8300862D88 /* Assets.xcassets */,
-				D860B9FF2EB50F8300862D88 /* Persistence.swift */,
-				D860BA012EB50F8300862D88 /* FreeGamesCatalog.xcdatamodeld */,
 				D860B9FC2EB50F8300862D88 /* Preview Content */,
 			);
 			path = FreeGamesCatalog;
@@ -119,6 +144,7 @@
 		D860BA0B2EB50F8300862D88 /* FreeGamesCatalogTests */ = {
 			isa = PBXGroup;
 			children = (
+				D860BA402EB53E0B00862D88 /* Fixtures */,
 				D860BA0C2EB50F8300862D88 /* FreeGamesCatalogTests.swift */,
 			);
 			path = FreeGamesCatalogTests;
@@ -131,6 +157,96 @@
 				D860BA182EB50F8300862D88 /* FreeGamesCatalogUITestsLaunchTests.swift */,
 			);
 			path = FreeGamesCatalogUITests;
+			sourceTree = "<group>";
+		};
+		D860BA252EB52FF300862D88 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D860B9F62EB50F8000862D88 /* FreeGamesCatalogApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D860BA262EB5301100862D88 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D860BA012EB50F8300862D88 /* FreeGamesCatalog.xcdatamodeld */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D860BA272EB5302900862D88 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				D860BA332EB5335600862D88 /* GamesList */,
+				D860BA322EB5334600862D88 /* GameDetail */,
+				D860BA312EB5333D00862D88 /* Startup */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		D860BA282EB5303100862D88 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D860B9FF2EB50F8300862D88 /* Persistence.swift */,
+				D83D76AC2EB67ACE00C39F4F /* Theme.swift */,
+				D860BA292EB5306E00862D88 /* API */,
+				D860BA2E2EB531F500862D88 /* Repository */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		D860BA292EB5306E00862D88 /* API */ = {
+			isa = PBXGroup;
+			children = (
+				D860BA2A2EB530B900862D88 /* GameDTO.swift */,
+				D860BA2C2EB5311500862D88 /* GameService.swift */,
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
+		D860BA2E2EB531F500862D88 /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				D860BA2F2EB5324900862D88 /* GameRepository.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		D860BA312EB5333D00862D88 /* Startup */ = {
+			isa = PBXGroup;
+			children = (
+				D860BA342EB533AB00862D88 /* StartupViewModel.swift */,
+				D860BA362EB533C800862D88 /* StartupView.swift */,
+			);
+			path = Startup;
+			sourceTree = "<group>";
+		};
+		D860BA322EB5334600862D88 /* GameDetail */ = {
+			isa = PBXGroup;
+			children = (
+				D860BA3C2EB5372000862D88 /* GameDetailView.swift */,
+				D860BA3E2EB5373A00862D88 /* EditGameView.swift */,
+			);
+			path = GameDetail;
+			sourceTree = "<group>";
+		};
+		D860BA332EB5335600862D88 /* GamesList */ = {
+			isa = PBXGroup;
+			children = (
+				D860BA382EB5366100862D88 /* GameListViewModel.swift */,
+				D860BA3A2EB5368300862D88 /* GameListView.swift */,
+				D83D76AE2EB67B3600C39F4F /* GameRowView.swift */,
+			);
+			path = GamesList;
+			sourceTree = "<group>";
+		};
+		D860BA402EB53E0B00862D88 /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				D860BA412EB53E2C00862D88 /* sample.json */,
+			);
+			path = Fixtures;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -246,6 +362,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D860BA422EB53E2D00862D88 /* sample.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -263,10 +380,21 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D860BA392EB5366100862D88 /* GameListViewModel.swift in Sources */,
+				D860BA352EB533AB00862D88 /* StartupViewModel.swift in Sources */,
+				D83D76AF2EB67B3600C39F4F /* GameRowView.swift in Sources */,
+				D860BA372EB533C800862D88 /* StartupView.swift in Sources */,
+				D860BA3D2EB5372000862D88 /* GameDetailView.swift in Sources */,
 				D860BA002EB50F8300862D88 /* Persistence.swift in Sources */,
 				D860B9F92EB50F8000862D88 /* ContentView.swift in Sources */,
+				D860BA3F2EB5373A00862D88 /* EditGameView.swift in Sources */,
+				D860BA2B2EB530B900862D88 /* GameDTO.swift in Sources */,
+				D860BA2D2EB5311500862D88 /* GameService.swift in Sources */,
 				D860B9F72EB50F8000862D88 /* FreeGamesCatalogApp.swift in Sources */,
+				D860BA302EB5324900862D88 /* GameRepository.swift in Sources */,
 				D860BA032EB50F8300862D88 /* FreeGamesCatalog.xcdatamodeld in Sources */,
+				D860BA3B2EB5368300862D88 /* GameListView.swift in Sources */,
+				D83D76AD2EB67ACF00C39F4F /* Theme.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -430,7 +558,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"FreeGamesCatalog/Preview Content\"";
-				DEVELOPMENT_TEAM = N6S56NK5UQ;
+				DEVELOPMENT_TEAM = GE4U8E8D5E;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -443,7 +571,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.salsatechco.FreeGamesCatalog;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jorgeduque.FreeGamesCatalog;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -459,7 +587,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"FreeGamesCatalog/Preview Content\"";
-				DEVELOPMENT_TEAM = N6S56NK5UQ;
+				DEVELOPMENT_TEAM = GE4U8E8D5E;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -472,7 +600,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.salsatechco.FreeGamesCatalog;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jorgeduque.FreeGamesCatalog;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -487,11 +615,11 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = N6S56NK5UQ;
+				DEVELOPMENT_TEAM = GE4U8E8D5E;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.salsatechco.FreeGamesCatalogTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jorgeduque.FreeGamesCatalogTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
@@ -507,11 +635,11 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = N6S56NK5UQ;
+				DEVELOPMENT_TEAM = GE4U8E8D5E;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.salsatechco.FreeGamesCatalogTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jorgeduque.FreeGamesCatalogTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
@@ -526,10 +654,10 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = N6S56NK5UQ;
+				DEVELOPMENT_TEAM = GE4U8E8D5E;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.salsatechco.FreeGamesCatalogUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jorgeduque.FreeGamesCatalogUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
@@ -544,10 +672,10 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = N6S56NK5UQ;
+				DEVELOPMENT_TEAM = GE4U8E8D5E;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.salsatechco.FreeGamesCatalogUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jorgeduque.FreeGamesCatalogUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
